@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#0b57d0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef4ff"
+textColor = "#1f2937"
+
+[server]
+maxUploadSize = 10
+
+[client]
+toolbarMode = "minimal"
